@@ -62,8 +62,6 @@
     .garden{height:clamp(150px,20vh,220px)}
   }
 
-0%{opacity:.85}}
-
   /* ---------- layout ---------- */
   .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:clamp(20px,4.6vw,44px) clamp(16px,4vw,32px) 44px}
 
@@ -366,7 +364,6 @@
     <canvas id="gardenCanvas" aria-hidden="true"></canvas>
   </div>
 </div>
-</div>
 
 <main class="wrap">
   <header class="head">
@@ -424,7 +421,6 @@ const CONFIG = {
   sonido: true           // campanita suave al abrir
 };
 
-
 /* 24 días. "t" = título, "m" = mensaje, "c" = canje (opcional).
    Podés cambiar cualquier texto: es lo único que se muestra.            */
 const DIAS = [
@@ -457,12 +453,12 @@ const DIAS = [
     c: "Elegís la peli. Yo hago la comida. Vos no lavás nada." },
 
   { t: "Las cosas chiquitas",
-    m: "se lo que te gusta leer, y que te gusta cierta cosa friki, se que te da cosa que te regale este tipo de cosas y mas de este en especial."
-    c: "tengo un libro / manga que darte, sorpresa el titulo. (es para que disfrutes leyendo, mua) " },
+    m: "Sé lo que te gusta leer, y que te gusta cierta cosa friki, sé que te da cosa que te regale este tipo de cosas y más de este en especial.",
+    c: "Tengo un libro / manga que darte, sorpresa el título. (es para que disfrutes leyendo, mua)" },
 
   { t: "Sin pantallas",
     m: "Un rato sin celulares, sin tele, sin nada. Solo nosotros dos y esa conversación que siempre queda para después.",
-    c: "Una hora sin pantallas. La programamos y la cumplimos. gey" },
+    c: "Una hora sin pantallas. arreglamos y la cumplimos. gey" },
 
   { t: "Carta",
     m: "Te escribí una carta que no me animo a decirte en voz alta. Spoiler: dice cosas buenas. Spoiler dos: la vas a tener que escuchar de mi boca.",
@@ -518,11 +514,11 @@ const DIAS = [
     ] },
 
   { t: "Tres días",
-    m: "Me gusta cómo sos, cómo te comportas como una chiquilla aveces, cómo te reís de tus propios chistes. Las cosas chiquitas son las que me tienen acá.",
-    c: "Contame tres cosas mías que te gustan. Sí, es una trampa para que me subas el ego mua." },
+    m: "Faltan tres. Ya casi. Te aviso que lo que viene no es un regalo caro: es tiempo, es atención, es todo lo que no se compra.",
+    c: "Elegí una noche de esta semana. Esa noche es tuya." },
 
   { t: "Lo que no digo seguido",
-    m: "Te lo digo poco: me hacés bien. No solo me gustás; me hacés de verdar mucho bien. Hay una diferencia enorme entre esas dos cosas.",
+    m: "Te lo digo poco: me hacés bien. No solo me gustás; me hacés de verdad mucho bien. Hay una diferencia enorme entre esas dos cosas.",
     c: "Leelo dos veces y creeme." },
 
   { t: "La víspera",
@@ -1685,10 +1681,6 @@ window.ESCENA = (function () {
 })();
 
 </script>
-
-
-
-
 
 
 </body>
